@@ -21,6 +21,3 @@ The repository documentation is primarily in English for accessibility to an int
 
 These are coursework projects, not peer-reviewed publications. Descriptions are limited to the algorithms and analyses present in the notebooks. Random simulations may produce different outputs on each run.
 
-## Upload instructions
-
-See the [Persian step-by-step GitHub upload guide](GITHUB_UPLOAD_GUIDE_FA.md).

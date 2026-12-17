@@ -52,7 +52,6 @@ The `results/figures/` folder contains figures saved in the original notebook ou
 
 ## Notes and limitations
 
-- The original notebook title incorrectly called this a percolation simulation; it has been corrected to match the actual Ising-model code.
 - The original size list contained L = 8, 12, 16, while the finite-size analysis later accessed data for L = 24 and 32. The prepared notebook now uses L = 8, 12, 16, 24, 32 so those later cells have the data they reference.
 - The full parameter sweep may take several minutes or longer, depending on hardware. For a quick test, reduce the lattice sizes, number of temperatures, and Monte Carlo steps.
 - The code uses dimensionless units with k_B = 1 and J = 1 in the default setup.

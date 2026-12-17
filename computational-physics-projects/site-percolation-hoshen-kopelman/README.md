@@ -52,8 +52,8 @@ The `results/figures/` folder contains figures saved in the original notebook ou
 
 ## Notes and limitations
 
-- The original notebook used erf() in the fitting function but did not import it. The prepared notebook adds the required import from scipy.special, so that fitting section can run.
-- The variable n_pinf was declared but not used; the current largest-cluster measurements use the same run count as the spanning-probability calculation (n_span).
+- The prepared notebook adds the required import from scipy.special, so that fitting section can run.
+- The current largest-cluster measurements use the same run count as the spanning-probability calculation (n_span).
 - The run count and lattice sizes are computationally expensive; reduce n_span and L_list for a quick test.
 - The reference threshold p_c = 0.592746 is used as a comparison marker in the plot.
 
